@@ -135,12 +135,14 @@
      e.g. `.site-nav{position:fixed} #appTop{top:49px} #appStage{inset:49px 0 0 0}`. -->
 <style>
 /* nav.css — self-contained apex site-nav chrome (primary nav + breadcrumb).
-   Loaded on EVERY page that carries <nav class="site-nav">, because some pages
+   Loaded on EVERY page that carries the primary site-nav element, because some pages
    (the full-viewport lab apps, including the home Precision Lab) do not load
    site.css. Palette variables are provided here as a fallback so the nav is
-   styled even without site.css; on pages that also load site.css the values are
-   identical, so there is no conflict. */
-.site-nav, .site-nav *{
+   styled even without site.css. They are set on the nav and breadcrumb only,
+   not on :root, so a page with its own theme (e.g. the dark Organism Explorer,
+   whose explorer/css/lab.css defines --panel/--ink/--r) keeps it; on pages that
+   load site.css the values are the same. */
+.site-nav,.site-crumb{
   --panel:#ffffff;--panel2:#faf8f2;--edge:#e7e2d5;--edge2:#d3ccba;
   --ink:#2b2824;--text:#423f38;--muted:#8b8678;--accent:#3a6ea8;--accent-soft:#e9f0f8;
   --shadow-lg:0 16px 48px rgba(45,38,26,.20);--r:16px;
@@ -187,6 +189,13 @@
 }
 .nav-panel a:hover{background:var(--accent-soft);color:var(--accent)}
 .nav-panel a.current,.nav-panel a[aria-current]{color:var(--accent);background:var(--accent-soft);font-weight:600}
+/* The last two menus (Evidence, About) sit at the right edge: open their panels
+   leftwards so they never reach past the viewport. A hidden panel still counts
+   toward the page's scroll width, so a left-aligned one there made the whole
+   page scroll sideways (5 px at 1366, 48 px at 1280, ~115 px at 1024). */
+@media(min-width:861px){
+  .nav-group:nth-last-child(-n+2)>.nav-panel{left:auto;right:0}
+}
 .site-nav-toggle{
   display:none;margin-left:auto;background:none;border:1px solid var(--edge2);
   border-radius:8px;font-size:17px;line-height:1;padding:6px 11px;cursor:pointer;color:var(--ink);
@@ -237,6 +246,7 @@
           <a href="/echo-lab" role="menuitem">Echo Lab</a>
           <a href="/loop-lab" role="menuitem">Loop Lab</a>
           <a href="/heart-lab" role="menuitem">Heart Lab</a>
+          <a href="/flip-lab" role="menuitem">Flip Lab</a>
           <a href="/cell-lab" role="menuitem">Cell Lab</a>
           <a href="/sensorium" role="menuitem">Sensorium</a>
           <a href="/classroom" role="menuitem">The classroom</a>
@@ -282,6 +292,7 @@
           <a href="/about" role="menuitem">About</a>
           <a href="/michael" role="menuitem">The Record</a>
           <a href="/book" role="menuitem">Big Brains Need Big Worlds</a>
+          <a href="/1000-ways" role="menuitem">1000 Ways to Save the World</a>
           <a href="/run-on-rhythm" role="menuitem">Run on Rhythm</a>
           <a href="/contribute" role="menuitem">Contribute</a>
         </div>
