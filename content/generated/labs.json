@@ -2,7 +2,7 @@
   "schema_version": 1,
   "schema": "uni.public.labs/1.0.0",
   "generated_by": "generators/build_labs.cjs",
-  "read_at": "2026-12-18T14:18:53.170Z",
+  "read_at": "2026-12-18T15:12:54.897Z",
   "note": [
     "Vendored labs are served by this site as wrap(pinned lab source, vendored nav snippet): the",
     "pinned bytes of the lab at its workbench commit, with the canonical nav snippet (itself byte-",
@@ -613,8 +613,8 @@
       "title": "Flip Lab",
       "live_url": "https://universalnaturalintelligence.com/flip-lab",
       "source_note": "operator's campus repository (private)",
-      "one_line": "A sky reader that may be wired backwards: one reading says nothing, agreement between readings does, and one calibration reading is worth about twenty blind ones.",
-      "math": "Exact Bayesian filtering over a hidden front and a hidden, switching wiring (perception only)",
+      "one_line": "A messenger who might have their code backwards: one message tells you nothing, two in a row can help, and one test question is worth about twenty ordinary messages.",
+      "math": "Exact Bayesian filtering over a hidden storm and a hidden, swappable code (perception only: no choices, no learning)",
       "liveness": "NOT PROBED — the URL is a declared destination; a static build cannot honestly claim what answers right now"
     },
     {
