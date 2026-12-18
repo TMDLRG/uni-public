@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_by": "generators/build_nav.cjs",
-  "read_at": "2026-11-08T18:22:29.598Z",
+  "read_at": "2026-12-18T14:18:49.377Z",
   "note": [
     "The site chrome is vendored byte-for-byte from the apex Precision repo and verified against the",
     "pinned commit on every build; a mismatch fails the build. uni-public renders its nav from the",
@@ -9,7 +9,7 @@
   ],
   "source": {
     "repo": "Universal-Natural-Intelligence-Precision",
-    "pinned_commit": "f5fd920f115e00116b318a47d49fa2442d6ead9e",
+    "pinned_commit": "ad0376e5a15403b10af9eabe39806d3cfeb5f9e8",
     "root_key": "uni-precision"
   },
   "assets": [
@@ -17,8 +17,8 @@
       "vendored": "content/vendored/site-nav.json",
       "source": "nav/site-nav.json",
       "what": "the 6-group nav data — single source of truth",
-      "sha256": "8562890030388075142762a30c8276315697d085f698b69d8d7bde9af5c50b92",
-      "bytes": 3905,
+      "sha256": "4d5f45ad33e4329edc5b5972d6fb87cd9d3f52aae117448c02835b5deef20907",
+      "bytes": 4029,
       "verified": {
         "match": true,
         "method": "sha256(vendored) == sha256(git show <pin>:<source>)"
@@ -28,8 +28,8 @@
       "vendored": "public/nav.css",
       "source": "nav.css",
       "what": "self-contained grouped-nav + breadcrumb CSS (served at /nav.css)",
-      "sha256": "1801b905815a80628c748ea1f97fceabc4a73243870ed391a8e3ab425b2219f6",
-      "bytes": 4363,
+      "sha256": "dd0cfb86fc6012f6111a4ea15753b1dd5aab96f54a0e32ccb54f48e2b54c0d3e",
+      "bytes": 4951,
       "verified": {
         "match": true,
         "method": "sha256(vendored) == sha256(git show <pin>:<source>)"
@@ -50,8 +50,8 @@
       "vendored": "content/vendored/nav-snippet.html",
       "source": "nav/nav-snippet.html",
       "what": "the self-contained nav block (inline CSS+JS, palette scoped to .site-nav, zero external refs) injected into the vendored full-screen labs/rooms",
-      "sha256": "ce8b5606909ce0ec9f93a5e1225e97f7e297ef0bbd8bfe9e7a734a6c0eab0634",
-      "bytes": 10900,
+      "sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
+      "bytes": 11609,
       "verified": {
         "match": true,
         "method": "sha256(vendored) == sha256(git show <pin>:<source>)"
@@ -108,6 +108,10 @@
         {
           "label": "Heart Lab",
           "href": "/heart-lab"
+        },
+        {
+          "label": "Flip Lab",
+          "href": "/flip-lab"
         },
         {
           "label": "Cell Lab",
@@ -232,6 +236,10 @@
         {
           "label": "Big Brains Need Big Worlds",
           "href": "/book"
+        },
+        {
+          "label": "1000 Ways to Save the World",
+          "href": "/1000-ways"
         },
         {
           "label": "Run on Rhythm",

@@ -275,6 +275,14 @@
       "math": "Slow homeostatic regulation as inference over interoceptive states"
     },
     {
+      "id": "flip-lab",
+      "title": "Flip Lab",
+      "live_url": "https://universalnaturalintelligence.com/flip-lab",
+      "source_note": "operator's campus repository (private)",
+      "one_line": "A sky reader that may be wired backwards: one reading says nothing, agreement between readings does, and one calibration reading is worth about twenty blind ones.",
+      "math": "Exact Bayesian filtering over a hidden front and a hidden, switching wiring (perception only)"
+    },
+    {
       "id": "cell-lab",
       "title": "Cell Lab",
       "live_url": "https://universalnaturalintelligence.com/cell-lab",

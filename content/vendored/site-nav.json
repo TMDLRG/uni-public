@@ -15,6 +15,7 @@
       { "href": "/echo-lab", "label": "Echo Lab" },
       { "href": "/loop-lab", "label": "Loop Lab" },
       { "href": "/heart-lab", "label": "Heart Lab" },
+      { "href": "/flip-lab", "label": "Flip Lab" },
       { "href": "/cell-lab", "label": "Cell Lab" },
       { "href": "/sensorium", "label": "Sensorium" },
       { "href": "/classroom", "label": "The classroom" }
@@ -48,6 +49,7 @@
       { "href": "/about", "label": "About" },
       { "href": "/michael", "label": "The Record" },
       { "href": "/book", "label": "Big Brains Need Big Worlds" },
+      { "href": "/1000-ways", "label": "1000 Ways to Save the World" },
       { "href": "/run-on-rhythm", "label": "Run on Rhythm" },
       { "href": "/contribute", "label": "Contribute" }
     ] }
