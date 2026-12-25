@@ -2,7 +2,7 @@
   "schema_version": 1,
   "schema": "uni.public.rooms/1.0.0",
   "generated_by": "generators/build_rooms.cjs",
-  "read_at": "2026-12-18T14:18:58.096Z",
+  "read_at": "2026-12-25T19:04:47.750Z",
   "note": [
     "THE ROOMS REGISTRY — the walk-in surfaces of the University: the classroom, the specimen and",
     "model pages around it, and the whiteboard where the mathematics is drawn live.",
@@ -34,7 +34,7 @@
   ],
   "nav_chrome": {
     "source": "content/vendored/nav-snippet.html",
-    "sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
+    "sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
     "injected": "verbatim, once, immediately after <body> — HTML rooms only; binary assets carry no nav"
   },
   "sources": {
@@ -66,9 +66,9 @@
       "one_line": "The room you stand in: a photo-real laboratory with pixel-measured, hash-bound hotspots — the whiteboard, the specimen bench, the frequency wall and the mind-body wall.",
       "what_is_static_here": "the two viewer-API fetches fail closed into the page's own fallbacks; everything else — the room, the anchors, the specimens, the microscopy — is served from this site",
       "content_sha256": "a4f1515153d3b9206a2ca92be838ec3cc3d5f9473d53947f7141c7134bc84a93",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "e98e669858a5ae9176be2c463f214c14022d40bd4d8a49bf922b43520d23b69f",
-      "bytes": 63638,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "d8a3c538c9b7de61a19d4b621ba5ae1583342d41abe58bfde67913a883619757",
+      "bytes": 72960,
       "verified": {
         "match": true,
         "method": "sha256(served) == sha256(wrap(git show <pin>:<src>, content/vendored/nav-snippet.html))"
@@ -87,9 +87,9 @@
       "one_line": "Every model the laboratory carries, as the classroom's own model wall presents them.",
       "what_is_static_here": "the live model-registry fetch fails closed; the page's built-in content is served as committed",
       "content_sha256": "227c7a0edff18559b0a5aa67e9a93aa7db72de43b55813c312e8f9d3b3a34a54",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "9dda55f0668a89e5f351d14189d7d378b2965d7f9c140cf81780bac6df53f604",
-      "bytes": 36311,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "4557a673259419807840ff6240ed9396ebc072b28c26c7ae19d4f35183665388",
+      "bytes": 45633,
       "verified": {
         "match": true,
         "method": "sha256(served) == sha256(wrap(git show <pin>:<src>, content/vendored/nav-snippet.html))"
@@ -108,9 +108,9 @@
       "one_line": "How the laboratory is built: the world process, the recorder, the reconstruction and the agent, kept deliberately separate.",
       "what_is_static_here": "fully static — no fetches",
       "content_sha256": "e9436a6615414253355b0107a2d73daa9f36c8c50a1c38b399859aac39608f2a",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "4322917fe7120e3e6cdee15659dfaf2e70104e99827f20645c337824f6eba633",
-      "bytes": 30940,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "2d8c31344ebad6baddd2215e21e7f4414a640263b4e48a010f680079df2e0826",
+      "bytes": 40262,
       "verified": {
         "match": true,
         "method": "sha256(served) == sha256(wrap(git show <pin>:<src>, content/vendored/nav-snippet.html))"
@@ -129,9 +129,9 @@
       "one_line": "The dated state of the parity programme: the ladder, the gates, and what stands where — as of the date in its own title.",
       "what_is_static_here": "a dated document by design; it says its own date",
       "content_sha256": "436acd02041e42ad3bf22c7f95d20722d321516540bec41a9faca752b40287ad",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "b983024441de597abd730f8c4afa000cb594b768f531e9cd49fe94171c5d4506",
-      "bytes": 37531,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "1010b198334e547bbdc8f8fb5c4d8b441babe1223c02a36fdb1fa28ba3b44857",
+      "bytes": 46853,
       "verified": {
         "match": true,
         "method": "sha256(served) == sha256(wrap(git show <pin>:<src>, content/vendored/nav-snippet.html))"
@@ -150,9 +150,9 @@
       "one_line": "Every matrix drawn, every step of the mathematics shown as it happens — the colony's generative model on one board.",
       "what_is_static_here": "fully static — no fetches; the defaults on the board are the committed defaults",
       "content_sha256": "7d7658495e6e08a4755a006a96411da0f7a6024b83d8439c4c580dda04229f02",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "e6d0b09587fc7a8d47262aa5348f930df8133ccdfb431b8e7f4fb15b63cbbfae",
-      "bytes": 42969,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "254283a6c10b61e70aecd20a30fbdb861f785b5afc1726524e74f178151b94ee",
+      "bytes": 52291,
       "verified": {
         "match": true,
         "method": "sha256(served) == sha256(wrap(git show <pin>:<src>, content/vendored/nav-snippet.html))"
@@ -171,9 +171,9 @@
       "one_line": "The organism view of the same mathematics: the factors as organs of one living loop.",
       "what_is_static_here": "fully static — no fetches",
       "content_sha256": "19c3064aba2ecc914551c3cf6bea4c85fa9fa728d4db581c249ca18f1cec80d4",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "0b77743287ff7267e672ff0a1abc5ac555088e7b21971187aa5aec151b00f05d",
-      "bytes": 30179,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "0b960703a11a3a16431041678cde53f98da81e28bbf378efa01d86db0d3b8e91",
+      "bytes": 39501,
       "verified": {
         "match": true,
         "method": "sha256(served) == sha256(wrap(git show <pin>:<src>, content/vendored/nav-snippet.html))"

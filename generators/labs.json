@@ -283,6 +283,14 @@
       "math": "Exact Bayesian filtering over a hidden storm and a hidden, swappable code (perception only: no choices, no learning)"
     },
     {
+      "id": "mirror-lab",
+      "title": "Mirror Lab",
+      "live_url": "https://universalnaturalintelligence.com/mirror-lab",
+      "source_note": "public repository TMDLRG/UNI.MirrorLab",
+      "one_line": "A hidden mirror answers any pair of numbers. Some pairs teach you nothing, and what a pair is worth depends on how you listen.",
+      "math": "Exact Bayes over which of two or eight mirrors is in play, and what each pair of numbers would teach (the mirror never changes)"
+    },
+    {
       "id": "cell-lab",
       "title": "Cell Lab",
       "live_url": "https://universalnaturalintelligence.com/cell-lab",

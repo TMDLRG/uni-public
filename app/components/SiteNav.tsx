@@ -90,7 +90,7 @@ export default function SiteNav({ brand, groups }: { brand: Brand; groups: Group
     <nav className="site-nav" aria-label="Primary" ref={navRef}>
       <div className="site-nav-inner">
         <a className="site-brand" href={brand.href}>
-          <span className="mark">{brand.mark}</span>
+          <img className="mark" src="/assets/logo-mark.png" alt="" width={26} height={26} />
           <span className="full">{brand.label}</span>
         </a>
         <button
