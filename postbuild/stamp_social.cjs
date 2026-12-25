@@ -45,6 +45,8 @@ function firstParagraph(html) {
   const main = html.slice(Math.max(html.indexOf("<main"), 0)).replace(/<(script|style|nav)\b[\s\S]*?<\/\1>/g, "");
   for (const m of main.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)) {
     const text = m[1].replace(/<!--[\s\S]*?-->/g, "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+    const linked = [...m[1].matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)].reduce((n, l) => n + l[1].replace(/<[^>]+>/g, "").length, 0);
+    if (linked > text.length * 0.4) continue; // a row of links, not a description
     if (text.length >= 60) return text.length <= 180 ? text : text.slice(0, 179).replace(/\s+\S*$/, "") + "…";
   }
   return "";
@@ -89,8 +91,9 @@ function stamp(d) {
     tag("twitter:card", "name", "summary_large_image"), tag("twitter:title", "name", d.title),
     tag("twitter:description", "name", d.description), tag("twitter:image", "name", image),
   ].join("");
-  const end = d.html.indexOf("</head>");
-  if (end < 0) return false;
+  // The hand-written standalone pages have an implied head: the block goes after their title.
+  const close = d.html.indexOf("</head>");
+  const end = close >= 0 ? close : d.html.indexOf("</title>") + "</title>".length;
   const head = d.html.slice(0, end)
     .replace(/<meta (?:property|name)="(?:og|twitter):[^"]*"[^>]*>/g, "")
     .replace(/<link rel="(?:shortcut icon|icon|apple-touch-icon)"[^>]*>/g, "");
@@ -102,7 +105,9 @@ function main() {
   if (!fs.existsSync(OUT)) { console.error("stamp_social: out/ is missing — run `next build` first"); process.exit(1); }
   const files = walk(OUT).sort();
   const siteDescription = meta(fs.readFileSync(path.join(OUT, "index.html"), "utf8"), "description");
-  const all = files.map((f) => describe(f, siteDescription)).filter((d) => d.html.includes("</head>"));
+  const all = files.map((f) => describe(f, siteDescription)).filter((d) => d.html.includes("</title>"));
+  const skipped = files.length - all.length;
+  if (skipped) console.log(`stamp_social: ${skipped} file(s) have no <title> and are not pages with a preview`);
 
   if (process.argv.includes("--draw")) {
     const roots = JSON.parse(fs.readFileSync(path.join(ROOT, "generators", "roots.local.json"), "utf8")).roots;

@@ -1,4 +1,5 @@
 {
+ "architecture": "e193c7764feb5619",
  "articles-how-to": "bb8bf708a73b9fb7",
  "articles": "a04120dca69b8ca4",
  "articles-install": "0325e1638c312092",
@@ -14,6 +15,7 @@
  "articles-the-operator-plane": "2fecf4081d450bf5",
  "articles-the-producer": "c9f2163ed7fdb4ba",
  "build": "16ffe0066a5d9c8a",
+ "classroom": "6604a13eedc8bc7f",
  "contribute": "848ff8fd5184b924",
  "course": "3f5687363ff55953",
  "coverage": "47d34745a4cb25b1",
@@ -27,8 +29,11 @@
  "labs": "63f69d9e97e3e199",
  "live": "e4cec207526704dc",
  "mcp": "c61ad02fb1ad513d",
+ "model": "41ba425f787aa9f8",
+ "models": "3621980c27a36d31",
  "not-an-llm": "50dc130e592b72f4",
  "omissions": "6fdc4284b4b1aac1",
+ "organism": "324f0fce78f4b85a",
  "overview": "f9d3bc652438f8ab",
  "paths": "423b52cd266375f2",
  "play-anatomy-of-inference": "6d9f9631f06a516a",
@@ -53,6 +58,7 @@
  "play-jumping-frog": "1b14b2d93e1fcf50",
  "play-laplace-tower": "5e59c529cfd7f21f",
  "play-pomdp-machine": "35a5a4ec9fcc85e3",
+ "snapshot": "b8fec6d9c8e6f4d6",
  "start": "b9b7f786956c796d",
  "wiki": "a571025af79d5850",
  "wrong": "af36c05b5a9f017f"
