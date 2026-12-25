@@ -16,6 +16,7 @@
       { "href": "/loop-lab", "label": "Loop Lab" },
       { "href": "/heart-lab", "label": "Heart Lab" },
       { "href": "/flip-lab", "label": "Flip Lab" },
+      { "href": "/mirror-lab", "label": "Mirror Lab" },
       { "href": "/cell-lab", "label": "Cell Lab" },
       { "href": "/sensorium", "label": "Sensorium" },
       { "href": "/classroom", "label": "The classroom" }

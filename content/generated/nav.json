@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_by": "generators/build_nav.cjs",
-  "read_at": "2026-12-18T14:18:49.377Z",
+  "read_at": "2026-12-25T19:04:43.946Z",
   "note": [
     "The site chrome is vendored byte-for-byte from the apex Precision repo and verified against the",
     "pinned commit on every build; a mismatch fails the build. uni-public renders its nav from the",
@@ -9,7 +9,7 @@
   ],
   "source": {
     "repo": "Universal-Natural-Intelligence-Precision",
-    "pinned_commit": "ad0376e5a15403b10af9eabe39806d3cfeb5f9e8",
+    "pinned_commit": "ebe1714d732b009c8504e818ee118a0ba2c7434e",
     "root_key": "uni-precision"
   },
   "assets": [
@@ -17,8 +17,8 @@
       "vendored": "content/vendored/site-nav.json",
       "source": "nav/site-nav.json",
       "what": "the 6-group nav data — single source of truth",
-      "sha256": "4d5f45ad33e4329edc5b5972d6fb87cd9d3f52aae117448c02835b5deef20907",
-      "bytes": 4029,
+      "sha256": "b8629243ee6d6ccdd1142d6bf70f1bbe8051363e69678cd20eff132cdeffd816",
+      "bytes": 4085,
       "verified": {
         "match": true,
         "method": "sha256(vendored) == sha256(git show <pin>:<source>)"
@@ -28,8 +28,8 @@
       "vendored": "public/nav.css",
       "source": "nav.css",
       "what": "self-contained grouped-nav + breadcrumb CSS (served at /nav.css)",
-      "sha256": "dd0cfb86fc6012f6111a4ea15753b1dd5aab96f54a0e32ccb54f48e2b54c0d3e",
-      "bytes": 4951,
+      "sha256": "cced276a882c89f433c79d4c994804646e65f73eef39eb7e52b12fdc98e320fb",
+      "bytes": 5046,
       "verified": {
         "match": true,
         "method": "sha256(vendored) == sha256(git show <pin>:<source>)"
@@ -47,11 +47,44 @@
       }
     },
     {
+      "vendored": "public/assets/logo-mark.png",
+      "source": "assets/logo-mark.png",
+      "what": "the logo mark the menu shows, served at /assets/logo-mark.png",
+      "sha256": "3331c023be08d31bfa0ed7f47f652e3819f35d6f52fefd47d101ebb0fb8b64ed",
+      "bytes": 6837,
+      "verified": {
+        "match": true,
+        "method": "sha256(vendored) == sha256(git show <pin>:<source>)"
+      }
+    },
+    {
+      "vendored": "public/favicon.ico",
+      "source": "favicon.ico",
+      "what": "the tab icon",
+      "sha256": "df818662aa500c664426ff9eeaf77cf70890daebc44e34b5046ca2ab34a538d1",
+      "bytes": 7297,
+      "verified": {
+        "match": true,
+        "method": "sha256(vendored) == sha256(git show <pin>:<source>)"
+      }
+    },
+    {
+      "vendored": "public/assets/apple-touch-icon.png",
+      "source": "assets/apple-touch-icon.png",
+      "what": "the icon phones use",
+      "sha256": "7251d117faa5558475010d6c959975c4b16ebdcb7b1dcf8526a9e244ad697404",
+      "bytes": 41814,
+      "verified": {
+        "match": true,
+        "method": "sha256(vendored) == sha256(git show <pin>:<source>)"
+      }
+    },
+    {
       "vendored": "content/vendored/nav-snippet.html",
       "source": "nav/nav-snippet.html",
       "what": "the self-contained nav block (inline CSS+JS, palette scoped to .site-nav, zero external refs) injected into the vendored full-screen labs/rooms",
-      "sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "bytes": 11609,
+      "sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "bytes": 20931,
       "verified": {
         "match": true,
         "method": "sha256(vendored) == sha256(git show <pin>:<source>)"
@@ -112,6 +145,10 @@
         {
           "label": "Flip Lab",
           "href": "/flip-lab"
+        },
+        {
+          "label": "Mirror Lab",
+          "href": "/mirror-lab"
         },
         {
           "label": "Cell Lab",

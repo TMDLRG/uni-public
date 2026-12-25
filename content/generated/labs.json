@@ -2,7 +2,7 @@
   "schema_version": 1,
   "schema": "uni.public.labs/1.0.0",
   "generated_by": "generators/build_labs.cjs",
-  "read_at": "2026-12-18T15:12:54.897Z",
+  "read_at": "2026-12-25T19:04:45.525Z",
   "note": [
     "Vendored labs are served by this site as wrap(pinned lab source, vendored nav snippet): the",
     "pinned bytes of the lab at its workbench commit, with the canonical nav snippet (itself byte-",
@@ -14,7 +14,7 @@
   ],
   "nav_chrome": {
     "source": "content/vendored/nav-snippet.html",
-    "sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
+    "sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
     "injected": "verbatim, once, immediately after <body>"
   },
   "workbench": {
@@ -30,7 +30,7 @@
   },
   "counts": {
     "vendored": 22,
-    "external": 7,
+    "external": 8,
     "not_hosted": 1
   },
   "vendored": [
@@ -51,9 +51,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "8afed0cb279593737eeec4e50ab93dd52aff2221d626b10acd15998863956660",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "b1a16a37fcf25caee2b68bcacb787a12533f0451f25183fce4f7dca484d3e152",
-      "bytes": 78394,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "bb208d72eaab28c28bdca7c21774bc4447ca437a8b0db63db3d57b4ae37fc5d4",
+      "bytes": 87716,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -76,9 +76,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "4270d1a8e00ab12d1d20ec297fc143e3ed2fd8ebc1a1bad8f9da6f83278ecb8c",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "c7db39ce4ad684c7c573cc7bad20e73a6d5b13cdac210e985321f44c7c324724",
-      "bytes": 52371,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "3a57adcdbc8882313e8a7ce155de9b814a4d3030a4bd8e53b19360b9ddc69431",
+      "bytes": 61693,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -101,9 +101,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "64e0d8e7f36f73e69687a7ddee764e1f27199a50df5592ea137aedb7ff83d7c6",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "5765c36b5c51d19186019b6347d4bde21aa6e61e64f1a4bcc94f991cf014634b",
-      "bytes": 43505,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "7b73ddb6f5c6201192ffcab153d4f6dd4ca4aad4c8b01ad5660f50c675e6c9f2",
+      "bytes": 52827,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -126,9 +126,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "a5e7191ca5e3de76f1ab959507c3492d67559fde5176f8c484205805aa68265e",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "29b9abadfa6c3c7a9a32ae8d92c02f1d2faa483cbc7357cc40f0036904db4174",
-      "bytes": 41335,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "8b19873edcbbd24f43c2972cca1d059682d71f38085a288c6106d85cc4e8667d",
+      "bytes": 50657,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -151,9 +151,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "3364d60ff007833dea1f325bc46d447945b1c743dc725278c88fe959a9eb9220",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "0b3b08ba137fc19e6b7895d458b1e94a455d2c992c9c845e7f19072791165e0c",
-      "bytes": 43466,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "94981e13c5ee3ac89f182376c682dc423b74443ecaf11c714e3e083493cc7cda",
+      "bytes": 52788,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -176,9 +176,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "9bc4dfaadc937d7cf7f237c84bafd5670c9df831b7984463cae036b52c10225a",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "68aa288873c099904ed278476d4527ccde01bd4acf8be3a5987d949449467ca0",
-      "bytes": 45101,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "cd7989171d90caf6b103a373440117e3efc4156c3c41ae438788d0d9804944ef",
+      "bytes": 54423,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -201,9 +201,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "93d86e2c44c7e7b00c0e21b38e3cccfe0501055aa4ef2a1ec31ab07ebfb7c4f2",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "84d9e34fec1026d4d5d917f4757d9b57dc4ecb2417f4a494dd9123663041deb7",
-      "bytes": 48225,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "b3ae8cf65f4cb365e9b47ff904c410622aacc03f97f96a7ba816d64bb90589ab",
+      "bytes": 57547,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -226,9 +226,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "c9a4e57accd92805c43a09285be9cf758332626f6210c7045d1ccc397b76bfd1",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "cd0a5450e7173769b4a1d2d42176dfbe5d02c73ec128fd1e4c6ae2219cb3ed37",
-      "bytes": 47374,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "d43cec1125458658834dc05721bff82462a92a9cdaec2d7f811c6062057704f7",
+      "bytes": 56696,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -251,9 +251,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "597b6b216b92de6748331dffd44fbdc36e462e322a6a059794833c9fd995f487",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "34d9200af7a17579ae825880f7cea01e47dae341b13f66f7df890559d39db02b",
-      "bytes": 46103,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "d1d7a99670b1e75d6ad6162d54fe3ebd500663d27c5013761637e9def2306298",
+      "bytes": 55425,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -276,9 +276,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "f8206a36f22fa581ca12f6230a6e1693902d9d182232bacbc158b3473c08164f",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "e1ee46b225ae40b12637bde54cffc079f8ea038edc418ad4a36a470cf41ba0e1",
-      "bytes": 49242,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "3e4616768f6986bd85e393e6811d134497e42189654cf3712e9f1f382483d3a3",
+      "bytes": 58564,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -301,9 +301,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "5527219bccd72f173da11a85d11eed4a73f314164fd4dbd615818c62d423a1aa",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "de13e3aad94a537464900201532d6710ac571f6b8000e2610de210c6f9e6040f",
-      "bytes": 46956,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "7ddb59b7b96c87d2f4d4a8ad0f6d1fe5406a7ebd33a75161f6fd5a80e4d4a15c",
+      "bytes": 56278,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -326,9 +326,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "833dfb03bb3e7f0d454229d18fef93eda3db0768dd7fc9cdb19cfa484f5e2cd0",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "f3b8069467aee5785e3d9feba60661ec10992a2c4d6ad9e228dfd6ba940efff2",
-      "bytes": 42901,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "16a017879a2bc85a14d14bee61dfdf3709a1c9d2d96ab5e6ca04a6936decb365",
+      "bytes": 52223,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -351,9 +351,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "b1365af8378e08647c22bf8f190a942472a0cd387f5d1333848c73cb810b1a51",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "514c98c9e22d0937ada68fa083f070d055bd06222a18832d25917ada66ac8ba5",
-      "bytes": 43888,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "977a8f02ee4637aa46e81cbe228f99d5bd9c3e07eec43cffe00ff44fee8d888c",
+      "bytes": 53210,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -376,9 +376,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "7b8ef9c7c8c80aa7a18526cf87f8160d7367a4b6c4285f9f222eecdeb29fffb1",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "888afe75e668878511c9032886a64c8747bf425c3d81cc28e9bbf8964594c49a",
-      "bytes": 45406,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "55e8e0f13a157c094539c46a63f49dbddeeb1719dd93a88f9d6aa637b6ec6055",
+      "bytes": 54728,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -401,9 +401,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "61417159241a8a38a845c86d1b55f3a8a23e3510db87cf0fd9c86eb3516da05c",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "c3e1c7aea94a1864c1b3a0f5476d041ec8f4e7dab773802bb9ff8c865c764847",
-      "bytes": 44419,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "3c0bbd1ae16f44e13b21559e42b53e0e00e30133f562fd02678ac5ff1ff2f359",
+      "bytes": 53741,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrapCbtFooter(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html), {prev,next,index,position from labs.json track+order}))"
@@ -424,9 +424,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "61e4db4f88baf03674ca6f26c1e1d4b249577e8e86e336d18a8d7dcf7574a219",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "7389257c8d9651a99a5deb988974a316d4118d4f9d51ce2307205ebf6d933c39",
-      "bytes": 126828,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "b1681e8c44bdacc862183800296547af73f484b2e665b5692e9b21aa94ea0d80",
+      "bytes": 136150,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html))"
@@ -447,9 +447,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "e0d80c4bd573aac877783a4270c6c25b7c38d09a720853e6bf106437fb3024c3",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "1475f8c582c74abd07c5476cd61f6f4ae7cfaa281067590b1129de074c7ef8ea",
-      "bytes": 102648,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "f17508c1902431a66994b4c6702689c270284c8e3c2eda3144ace9d4ac935b0c",
+      "bytes": 111970,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html))"
@@ -470,9 +470,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "ef0899cd8d45262bc102e19b5ffbc1537cc4c86f44593cbeef8909960036f1eb",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "7d0e945a2db8a44726edb7ae24554c291bb62fc2a5461125420254b91a9cb2ad",
-      "bytes": 95381,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "289568bb2e86cb8be8315b4e0c4f58b447bd15c2c9bcd1bafcfd0d81a42ae16b",
+      "bytes": 104703,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html))"
@@ -493,9 +493,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "1dda273ce562657e1ad09548f1d3f777ec390bc003c516f1321e4bc5068eaa68",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "aa338b7f0b74493f2044087f0b10ef477f2d194d537164e5284c184baa96707c",
-      "bytes": 100235,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "604f99c5fd5af604ddf083227cd99101777f059357cebae95bf7f2691ca1a0ad",
+      "bytes": 109557,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html))"
@@ -516,9 +516,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "5abad46eba4e167e9c84c777f6d5be8135f3428cd32d84378bca75616c72e29d",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "d32d890f2be682da5f8d9d9ac4698eb3037ed89cff35f825cc1797318cc279be",
-      "bytes": 92578,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "9c6452ec8072c7a525ae8f6c097183a5c2ea083a6c97407b7e8dc8c71b91e0a6",
+      "bytes": 101900,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html))"
@@ -539,9 +539,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "8ebe6c2214253b66661060d9b0094f6cd2ec46b502addc20c6628867684a3b24",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "78a8b373f7e2fd9aab7f1be1011caf3de7b429aec94ef3aa84f186841b3e0412",
-      "bytes": 107887,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "d1d7bcb9c0913955dd8b9203b1293391fc9dc59c89851ff36fb052f3c653a0b8",
+      "bytes": 117209,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html))"
@@ -562,9 +562,9 @@
         "commit_short": "35a0c64b3cf0"
       },
       "content_sha256": "3dcb75e0341394449811a29ab477f0f2cc0054e9ea6430985d5331837a0723a2",
-      "chrome_sha256": "ba9ede0a2ebe738ef27160ea856af3da29f89e01b0bf27a8a588aaf99f4d460d",
-      "served_sha256": "417bce043ac9ced3fd8b84888beecc80d47d2650b905af88ae55e437d9a15f8c",
-      "bytes": 100761,
+      "chrome_sha256": "893db82ff6797b75b228883f0fe93cd17e8866eb809b4da2f7cb7af354b4cf59",
+      "served_sha256": "491d5ddbaecccfbc52a03c2ce04bebd28c254d7a7e7fdf8947b8968e96630ac3",
+      "bytes": 110083,
       "verified": {
         "match": true,
         "method": "sha256(public/play copy) == sha256(wrap(git show <pinned_commit>:<source path>, content/vendored/nav-snippet.html))"
@@ -615,6 +615,15 @@
       "source_note": "operator's campus repository (private)",
       "one_line": "A messenger who might have their code backwards: one message tells you nothing, two in a row can help, and one test question is worth about twenty ordinary messages.",
       "math": "Exact Bayesian filtering over a hidden storm and a hidden, swappable code (perception only: no choices, no learning)",
+      "liveness": "NOT PROBED — the URL is a declared destination; a static build cannot honestly claim what answers right now"
+    },
+    {
+      "id": "mirror-lab",
+      "title": "Mirror Lab",
+      "live_url": "https://universalnaturalintelligence.com/mirror-lab",
+      "source_note": "public repository TMDLRG/UNI.MirrorLab",
+      "one_line": "A hidden mirror answers any pair of numbers. Some pairs teach you nothing, and what a pair is worth depends on how you listen.",
+      "math": "Exact Bayes over which of two or eight mirrors is in play, and what each pair of numbers would teach (the mirror never changes)",
       "liveness": "NOT PROBED — the URL is a declared destination; a static build cannot honestly claim what answers right now"
     },
     {
